@@ -7,7 +7,7 @@ toc: true
 toc_label: "Table of Contents"
 toc_icon: "book"
 toc_sticky: true
-last_modified_at: 2026-10-12
+last_modified_at: 2026-12-04
 ---
 
 <p>
@@ -45,10 +45,18 @@ I value calm communication, steady progress, and shared ownership. I believe goo
 <h2 id="resume">Resume</h2>
 
 <p>
-<small>v14.06 · Aug 2026</small>
+<small>v14.06 · Dec 2026</small>
 </p>
 
 <ul class="resume-variants">
+     <li>
+        <a href="/assets/portfolio/resume.dhouse.v14.06.2026-lead-full-stack-staff-ai-engineer.pdf"
+            target="_blank"
+            rel="noopener noreferrer">
+            Lead Full-Stack Engineer and Staff AI Engineer
+        </a>
+    </li>
+    <!--
     <li>
         <a href="/assets/portfolio/resume.dhouse.v14.06.2026-staff-ai-engineer.pdf"
             target="_blank"
@@ -63,7 +71,6 @@ I value calm communication, steady progress, and shared ownership. I believe goo
             Lead Full-Stack Engineer
         </a>
     </li>
-    <!--
     <li>
         <a href="/assets/portfolio/resume.dhouse.v14.06.2026-developer-relations.pdf"
             target="_blank"
